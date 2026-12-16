@@ -9,3 +9,5 @@ def is_allowed(timestamps: deque[float], max_req: int, window_sec: int) -> bool:
         return False
     timestamps.append(now)
     return True
+
+# Trigger live PR synchronize review
